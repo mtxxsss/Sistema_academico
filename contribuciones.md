@@ -7,8 +7,9 @@ Comparación entre dos versiones del proyecto:
 
 ## Resumen
 
-Inicialmente Tomás planteó la estructura del programa, algunos archivos .txt y .py que se iban a usar después.Luego subió una versión ya completa en la que todos trabajron pero luego Daniel subió una versión mejorada y con algunos cambios.
-| | Tomás Sandoval | Daniel Ferrer |
+Inicialmente Tomás planteó la estructura del programa, algunos archivos .txt y .py que se iban a usar después. Luego subió una versión ya completa en la que todos trabajarón pero luego Daniel subió una versión mejorada y con algunos cambios en los que todos colaborarón.
+
+| | 1er programa | 2do programa |
 |---|---|---|
 | Código Python | 6 archivos, 528 líneas (`main.py` + paquete `programa/`) | 6 archivos, 2141 líneas |
 | Documentación | `README.md` (35 líneas) | `README.md` (141 líneas) + `docs/` (11 documentos, ~1800 líneas) |
@@ -19,14 +20,14 @@ Inicialmente Tomás planteó la estructura del programa, algunos archivos .txt y
 
 ---
 
-## Tomás Sandoval
+## Tomás sandoval
 
 ### En el repositorio
 
 - `1baaa75` Initial commit: `.gitattributes`.
 - `424d46a` Creación de archivos: estructura `src/` (`main.py`, `horario.py`, `registro.py`, `usuarios.py`) y `datos/` (`asistencias.txt`, `materias.txt`, `notas.txt`). Los 7 archivos estaban vacíos.
 
-### Versión del zip
+## Versión del zip - 1er programa
 
 | Archivo | Qué hace |
 |---------|----------|
@@ -42,7 +43,8 @@ Inicialmente Tomás planteó la estructura del programa, algunos archivos .txt y
 
 ---
 
-## Daniel Ferrer
+
+##2do programa
 
 ### Archivos nuevos
 
@@ -66,7 +68,7 @@ Inicialmente Tomás planteó la estructura del programa, algunos archivos .txt y
 - **Persistencia cifrada** con César, documentada como demostración educativa.
 - **Pruebas automáticas.**
 
-### Lo que quitó de la versión de Tomás
+### Lo que quitó del 1er programa
 
 - Registro de usuarios y contraseñas con hash PBKDF2. Ahora solo se pide el nombre de usuario.
 - Los programas MAT y EST. Solo queda Ciencias de la Computación.
@@ -76,13 +78,13 @@ Inicialmente Tomás planteó la estructura del programa, algunos archivos .txt y
 - El registro manual de materias aprobadas. El historial viene precargado.
 - Los archivos `.txt` separados por `|` y el `.gitignore`.
 
-La versión de Tomás usa clases, `dataclass`, `lambda`, comprensiones, `pathlib` y `hashlib`. La de Daniel cumple restricciones que prohíben todo eso (están en `docs/02_requisitos_no_funcionales.md` y las revisa `pruebas.py`). Esto podría explicar por qué la reescribió en vez de modificarla.
+El primer programa usa clases, `dataclass`, `lambda`, comprensiones, `pathlib` y `hashlib`. La de Daniel cumple restricciones que prohíben todo eso (están en `docs/02_requisitos_no_funcionales.md` y las revisa `pruebas.py`). Esto podría explicar por qué la reescribió en vez de modificarla.
 
-### Lo que conservó o adaptó de Tomás
+### Lo que conservó o adaptó del primer programa
 
 No hay líneas de código copiadas, pero sí ideas y datos parecidos:
 
-| Idea | Tomás | Daniel |
+| Idea | 1er programa | 2do programa |
 |------|-------|--------|
 | Asignaturas disponibles | `materias_disponibles`: excluye aprobadas y en curso, exige todos los prerrequisitos aprobados | `asignaturas_candidatas`: misma regla |
 | Recomendador | `recomendar_materias`: ordena por semestre y agrega mientras no pase de 16 créditos | `recomendar_asignaturas`: mismo método voraz, con enfoque, límite variable y motivos |
@@ -102,6 +104,43 @@ Algunas franjas horarias coinciden. Pueden ser coincidencia, porque son bloques 
 | C07 Probabilidad | Lunes y miércoles 14:00-16:00 | CC301 Algoritmos |
 
 ---
+## Distribución de trabajo 1er archivo.
+### Tomás Sandoval
+En esta primera versión del programa Tomás copntribuyó con los archivos:
+
+-horario.py(Archivo que gestiona todo lo relacionado con los horarios, registrar horarios, buscador de grupos, analizar si dos materias se chocan).
+-recomendaciones.py(Dos funciones que analizan los criterios de las materias, como créditos , si ya estan aprobadas, si cumplen con las necesidades del usuario).
+-materias.py(Varias funciones para cargar, mostrar materias).
+
+### Daniel Ferrer
+Daniel contribuyó con los archivos:
+
+-registro.py(Se encarga de los registros de asistencias y notas, y los muestra a los estudiantes).
+-usuarios.py(Se encarga de registrar y autenticar usuarios, usa las libreria hashlib para encriptar las contraseñas).
+
+### Matias Castiblanco
+Matias contribuyó con el archivo:
+
+-main.py(Se encarga del funcionamiento del programa, todas las funciones de los demás archivos se usan acá. También plantea la interfaz del programa y el funcionamiento del menú).
+
+## Distribución de trabajo 2do archivo.
+### Tomás Sandoval
+En esta segunda versión del programa Tomás copntribuyó con los archivos:
+
+-datos_iniciales.py(Archivo con funiones que retornan listas de diccionarios con lo s dato inicales como usuarios y materias).
+-funciones.py, en los apartados de: búsquedas, cursos, horarios, historial y plan de estudios, recomendador académico().
+
+### Daniel Ferrer
+Daniel contribuyó con los archivos:
+
+-config.py(SOn datos necesarios para todo el proyecto).
+-almacenamiento.py(Se encarga de gestionar los datos, cifrarlos, cargarlos, leerlos y guardarlos).
+-funciones.py, en los apartados Notas y promedios, fallas, cambios que hace el docente, validacioón de lo que escribe el usuario.
+
+### Matias Castiblanco
+Matias contribuyó con el archivo:
+
+-main.py(Se encarga del funcionamiento del programa, todas las funciones de los demás archivos se usan acá. También plantea la interfaz del programa y el funcionamiento del menú).
 
 ## Ajustes de integración (no son de Tomás ni de Daniel)
 

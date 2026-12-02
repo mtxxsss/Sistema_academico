@@ -149,7 +149,6 @@ Es solo para mostrar la idea: no protege nada de verdad. Hay apenas 75 claves po
 - Cualquiera que sepa un nombre de usuario puede entrar.
 - No se pueden crear usuarios, materias ni cursos desde el programa.
 - El cifrado César no es seguridad real.
-- Si se presiona `Ctrl+C`, Python muestra su mensaje de interrupción, porque no usamos `try`.
 - El programa no sabe la fecha de hoy, así que no revisa si la fecha de una falla es futura.
 - Los prerrequisitos de las 3 materias optativas no aparecen en la malla oficial; los que usamos son inventados y el programa los marca como "pendiente de verificación".
 
@@ -157,7 +156,7 @@ Es solo para mostrar la idea: no protege nada de verdad. Hay apenas 75 claves po
 
 Usamos inteligencia artificial en el proyecto:
 
-- **Claude (Anthropic), en Claude Code.** La usamos inicialmente para estrucurar nuestro program, no sabiamos bien por donde empezar. Cuando usamos claude por primera vez nos recomendo usar clases, aprendimos un poco sobre ello, sin embargo decidimos reemplazar esto por otras formas de declarar las materias y usuarios. Después nos recomendo usar archivos .jason para almacenar la información sin embargo preferimos uusar un archivo .txt y eliminar ciertas librerias que nos había recomendado. Finalmente nos ayudó con el archivo pruebas.py para saber el estado de nuestro programa, y nos ayudó acorregir ciertos detalles y ordenar de mejor manera nuestro progrma.
+- **Claude (Anthropic), en Claude Code.** La usamos inicialmente para estructurar nuestro programa, no sabiamos bien por donde empezar. Cuando usamos claude por primera vez nos recomendo usar clases, aprendimos un poco sobre ello, sin embargo decidimos reemplazar esto por otras formas de declarar las materias y usuarios. Después nos recomendo usar archivos .jason para almacenar la información sin embargo preferimos usar un archivo .txt y eliminar ciertas librerias que nos había recomendado. Finalmente nos ayudó con el archivo pruebas.py para saber el estado de nuestro programa, y nos ayudó a corregir ciertos detalles y ordenar de mejor manera nuestro progrma.
 
 
 ## 6. Referencias

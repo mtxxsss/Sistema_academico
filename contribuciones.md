@@ -80,7 +80,7 @@ Inicialmente Tomás planteó la estructura del programa, algunos archivos .txt y
 
 El primer programa usa clases, `dataclass`, `lambda`, comprensiones, `pathlib` y `hashlib`. La de Daniel cumple restricciones que prohíben todo eso (están en `docs/02_requisitos_no_funcionales.md` y las revisa `pruebas.py`). Esto podría explicar por qué la reescribió en vez de modificarla.
 
-### Lo que conservó o adaptó del primer programa
+### Lo que conservó o adaptó del 1er programa
 
 No hay líneas de código copiadas, pero sí ideas y datos parecidos:
 
@@ -96,7 +96,7 @@ No hay líneas de código copiadas, pero sí ideas y datos parecidos:
 
 Algunas franjas horarias coinciden. Pueden ser coincidencia, porque son bloques de 2 horas comunes:
 
-| Curso de Daniel | Franja | Grupo de Tomás con la misma franja |
+| Curso del 1er programa| Franja | Grupo del 1er programa con la misma franja |
 |-----------------|--------|------------------------------------|
 | C02 Introducción a las ciencias de la computación | Martes y jueves 09:00-11:00 | CC102 (misma materia) |
 | C01 Cálculo diferencial, Aula 101 | Lunes y miércoles 07:00-09:00 | CC101 Fundamentos, Aula 101 |

@@ -142,7 +142,7 @@ Matias contribuyó con el archivo:
 
 -main.py(Se encarga del funcionamiento del programa, todas las funciones de los demás archivos se usan acá. También plantea la interfaz del programa y el funcionamiento del menú).
 
-## Ajustes de integración (no son de Tomás ni de Daniel)
+## Ajustes de integración 
 
 Se hicieron al subir la versión de Daniel al repositorio y todavía no tienen commit:
 

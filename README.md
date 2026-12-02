@@ -48,7 +48,6 @@ Este programa junta todo eso en la consola. El profesor maneja sus cursos y el e
 - **Sin contraseñas.** Se entra con el nombre de usuario, para que el programa sea fácil de probar. Sabemos que en un sistema real esto no sirve.
 - **Datos precargados.** No hay administrador: los usuarios, materias, cursos e historial vienen listos desde `datos_iniciales.py`. Desde el programa solo se registran notas, fallas y cambios de aula o descripción de un curso.
 - **Un plan de estudios real.** Usamos 15 materias de la malla de Ciencias de la Computación de la UNAL, con sus códigos, nombres y créditos oficiales. Lo demás (profesores, estudiantes, notas, horarios) es inventado.
-- **Solo lo que vimos en clase.** Funciones, condicionales, ciclos, cadenas, listas y tuplas. No usamos diccionarios, clases ni módulos externos, para poder explicar cada línea.
 
 ### Cómo están organizados los archivos
 

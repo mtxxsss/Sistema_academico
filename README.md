@@ -126,7 +126,6 @@ Luego el programa:
 4. Las va agregando mientras no se pase del límite de créditos.
 5. Explica por qué recomienda cada una.
 
-No usa inteligencia artificial: son reglas sencillas, parecidas a lo que haría uno revisando la malla a mano. Qué materia pertenece a qué enfoque lo decidimos nosotros.
 
 ### El cifrado César
 
@@ -154,22 +153,12 @@ Es solo para mostrar la idea: no protege nada de verdad. Hay apenas 75 claves po
 - El programa no sabe la fecha de hoy, así que no revisa si la fecha de una falla es futura.
 - Los prerrequisitos de las 3 materias optativas no aparecen en la malla oficial; los que usamos son inventados y el programa los marca como "pendiente de verificación".
 
-## 4. Contribución de cada integrante
-
-| Integrante | Qué hizo |
-|------------|----------|
-| Tomás Sandoval | Creó el repositorio y la primera versión: registro de usuarios con contraseña, materias con prerrequisitos, recomendación por créditos, armado de horario y registro de notas y asistencia. De su versión quedaron la idea del recomendador (materias disponibles según prerrequisitos y un límite de créditos), la escala de notas y el periodo 2026-2. |
-| Daniel Ferrer | Rehízo el programa completo con los dos roles (profesor y estudiante), las 15 materias reales de la malla, el recomendador por enfoque y carga, el cifrado César, los datos de ejemplo y las pruebas automáticas. |
-| [tu nombre] | Pulió la parte de consola y simplificó el código para que use solo lo visto en el curso: cambió los diccionarios por listas, el formato JSON por texto con `\|`, quitó `os`, `datetime` y `try`, acortó los comentarios y escribió este reporte. |
-
-El historial de commits del repositorio debe coincidir con esta tabla.
-
 ## 5. Uso de IA
 
-Usamos inteligencia artificial en el proyecto, como lo permite el enunciado:
+Usamos inteligencia artificial en el proyecto:
 
-- **Claude (Anthropic), en Claude Code.** Se usó para reescribir el código sin diccionarios ni `json`, quitar los módulos que no vimos en clase, acortar los comentarios, adaptar las pruebas y redactar este README. Revisamos todo el código y lo probamos antes de entregarlo.
-- **[Daniel: completar].** La versión de Daniel traía una carpeta `.kiro`, que es de la herramienta Kiro. Falta confirmar si se usó y para qué.
+- **Claude (Anthropic), en Claude Code.** La usamos inicialmente para estrucurar nuestro program, no sabiamos bien por donde empezar. Cuando usamos claude por primera vez nos recomendo usar clases, aprendimos un poco sobre ello, sin embargo decidimos reemplazar esto por otras formas de declarar las materias y usuarios. Después nos recomendo usar archivos .jason para almacenar la información sin embargo preferimos uusar un archivo .txt y eliminar ciertas librerias que nos había recomendado. Finalmente nos ayudó con el archivo pruebas.py para saber el estado de nuestro programa, y nos ayudó acorregir ciertos detalles y ordenar de mejor manera nuestro progrma.
+
 
 ## 6. Referencias
 

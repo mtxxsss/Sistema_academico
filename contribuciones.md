@@ -7,7 +7,7 @@ Comparación entre dos versiones del proyecto:
 
 ## Resumen
 
-Inicialmente Tomás planteó la estructura del programa, algunos archivos .txt y .py que se iban a usar después.Daniel subió una versión.
+Inicialmente Tomás planteó la estructura del programa, algunos archivos .txt y .py que se iban a usar después.Luego subió una versión ya completa en la que todos trabajron pero luego Daniel subió una versión mejorada y con algunos cambios.
 | | Tomás Sandoval | Daniel Ferrer |
 |---|---|---|
 | Código Python | 6 archivos, 528 líneas (`main.py` + paquete `programa/`) | 6 archivos, 2141 líneas |

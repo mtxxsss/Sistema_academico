@@ -44,7 +44,7 @@ Inicialmente Tomás planteó la estructura del programa, algunos archivos .txt y
 ---
 
 
-##2do programa
+## 2do programa
 
 ### Archivos nuevos
 

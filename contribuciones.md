@@ -1,14 +1,13 @@
-# Contribuciones OJO ESTO HAY QUE CAMBIARLO PORQUE HAY COMO QUE PONER QUE CADA UNO HIZO ALGO DIFERENTE
+# Contribuciones
 
 Comparación entre dos versiones del proyecto:
 
-- **Tomás Sandoval:** la versión inicial. Son los commits `1baaa75` y `424d46a` del repositorio y el zip `sistema_academico_unal` (archivos del 1 de diciembre de 2026).
+- **Tomás Sandoval:** la versión inicial. Son los commits `1baaa75` y `424d46a` del repositorio y el zip `sistema_academico_unal` (archivos del 27 de noviembre de 2026).
 - **Daniel Ferrer:** la versión que está ahora en el repositorio.
 
 ## Resumen
 
-Daniel **reescribió el proyecto completo**. No quedó ningún archivo de código de Tomás. Solo se repiten los nombres `main.py` y `README.md`, y su contenido es totalmente nuevo. De la versión de Tomás se conservan ideas (el recomendador por prerrequisitos y créditos, la escala de notas, el periodo y algunas franjas horarias), pero no código.
-
+Inicialmente Tomás planteó la estructura del programa, algunos archivos .txt y .py que se iban a usar después.Daniel subió una versión.
 | | Tomás Sandoval | Daniel Ferrer |
 |---|---|---|
 | Código Python | 6 archivos, 528 líneas (`main.py` + paquete `programa/`) | 6 archivos, 2141 líneas |

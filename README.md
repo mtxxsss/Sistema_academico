@@ -2,7 +2,7 @@
 
 Proyecto final de Introducción a las Ciencias de la Computación y a la Programación (UNAL, 2026-2).
 
-**Integrantes:** Daniel Ferrer, Tomás Sandoval y [tu nombre].
+**Integrantes:** Daniel Ferrer, Tomás Sandoval y Matias Catiblanco.
 
 ## Cómo ejecutarlo
 

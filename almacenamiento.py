@@ -4,7 +4,6 @@ Formato: una línea por registro y los campos separados por "|". La primera
 palabra dice la tabla. Las listas dentro de un campo se separan con ",".
     curso|C01|2016377|mrodriguez|2026-2|Aula 101|Lunes 07:00-09:00|...
 
-AVISO: el César es solo educativo. Con 75 claves posibles se descifra fácil.
 """
 
 import config

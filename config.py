@@ -1,4 +1,4 @@
-"""Constantes del sistema. Ningún módulo las modifica."""
+"""Constantes del sistema"""
 
 
 # Archivo de datos (se crea en la carpeta desde donde se ejecuta el programa).
@@ -19,7 +19,7 @@ LARGO_MAXIMO_TEXTO = 60
 
 
 # ---------------------------------------------------------------------------
-# Cifrado César (solo educativo: no protege los datos de verdad)
+# Cifrado César
 # ---------------------------------------------------------------------------
 
 ALFABETO_CESAR = ("abcdefghijklmnñopqrstuvwxyz"

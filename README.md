@@ -2,7 +2,7 @@
 
 Proyecto final de Introducción a las Ciencias de la Computación y a la Programación (UNAL, 2026-2).
 
-**Integrantes:** Daniel Ferrer, Tomás Sandoval y Matias Catiblanco.
+**Integrantes:** Daniel Ferrer, Tomás Sandoval y Matías Castiblanco.
 
 ## Cómo ejecutarlo
 
@@ -116,7 +116,7 @@ Si el usuario escribe algo que no sirve (una letra donde va un número, una fech
 
 ### El recomendador
 
-El estudiante escoge un enfoque (inteligencia artificial, ciberseguridad, matemáticas, ciencia de datos, desarrollo de software, computación científica o sistemas y redes) y cuánta carga quiere: baja (hasta 10 créditos), moderada (15) o alta (20). Estos límites son inventados, no son los de la UNAL.
+El estudiante escoge un enfoque (inteligencia artificial, ciberseguridad, matemáticas, ciencia de datos, desarrollo de software, computación científica o sistemas y redes) y cuánta carga quiere: baja (hasta 10 créditos), moderada (15) o alta (20). Estos límites son inventados.
 
 Luego el programa:
 
@@ -126,38 +126,36 @@ Luego el programa:
 4. Las va agregando mientras no se pase del límite de créditos.
 5. Explica por qué recomienda cada una.
 
-
 ### El cifrado César
 
 Cada letra, número o vocal con tilde se cambia por la que está 7 puestos más adelante en el alfabeto. Al llegar al final se vuelve al principio. Los espacios y signos como `|` quedan igual. Para leer el archivo se hace lo mismo pero hacia atrás.
 
-Es solo para mostrar la idea: no protege nada de verdad. Hay apenas 75 claves posibles y la clave está escrita en `config.py`.
+La clave está escrita en `config.py`.
 
 ### Los datos y el archivo
 
 - La primera vez que se abre el programa se crea `datos_cifrados.txt` con los datos de ejemplo.
 - Cada nota, falla o cambio se guarda en el momento.
 - Para volver a los datos de ejemplo basta con borrar `datos_cifrados.txt`.
-- Si el archivo está dañado, el programa dice en qué línea y se cierra sin tocarlo.
 
 ### Pruebas
 
 `pruebas.py` revisa el cifrado, que los datos se guarden y se lean igual, los promedios, las validaciones, que un profesor no pueda tocar cursos ajenos y que el recomendador dé lo esperado. También revisa que el código no use diccionarios, `json`, `try` ni clases. Además probamos el programa a mano con todos los usuarios.
 
-### Limitaciones
+## 4. Contribución de cada integrante
 
-- Cualquiera que sepa un nombre de usuario puede entrar.
-- No se pueden crear usuarios, materias ni cursos desde el programa.
-- El cifrado César no es seguridad real.
-- El programa no sabe la fecha de hoy, así que no revisa si la fecha de una falla es futura.
-- Los prerrequisitos de las 3 materias optativas no aparecen en la malla oficial; los que usamos son inventados y el programa los marca como "pendiente de verificación".
+| Integrante | Qué hizo |
+|------------|----------|
+| Tomás Sandoval | Creó el repositorio en Github y la primera versión, registro de usuarios con contraseña, materias con prerrequisitos, recomendación por créditos, armado de horario y registro de notas y asistencia. De su versión quedaron la idea del recomendador (materias disponibles según prerrequisitos y un límite de créditos), la escala de notas y el periodo 2026-2. |
+| Daniel Ferrer | Cambió el programa en temas de estructura y puso los dos roles (profesor y estudiante), las 15 materias reales de la malla, el recomendador por enfoque y carga, el cifrado César, los datos de ejemplo y las pruebas automáticas. |
+| Matías Castiblanco | Pulió la parte de consola y simplificó el código, escribió este reporte y editó el video de la presentación.|
 
 ## 5. Uso de IA
 
 Usamos inteligencia artificial en el proyecto:
 
-- **Claude (Anthropic), en Claude Code.** La usamos inicialmente para estructurar nuestro programa, no sabiamos bien por donde empezar. Cuando usamos claude por primera vez nos recomendo usar clases, aprendimos un poco sobre ello, sin embargo decidimos reemplazar esto por otras formas de declarar las materias y usuarios. Después nos recomendo usar archivos .jason para almacenar la información sin embargo preferimos usar un archivo .txt y eliminar ciertas librerias que nos había recomendado. Finalmente nos ayudó con el archivo pruebas.py para saber el estado de nuestro programa, y nos ayudó a corregir ciertos detalles y ordenar de mejor manera nuestro progrma.
-
+- **Claude** Se usó para arreglar el formato del codigo, crear las pruebas, ayudar con los datos iniciales y organizar este reporte. Revisamos todo el código y lo probamos antes de entregarlo.
+- **Kiro** Se usó para planear como consumir los datos, qué funciones definir y buscar en internet las referencias y bajar el plan de la carrera en listas.
 
 ## 6. Referencias
 
@@ -165,4 +163,4 @@ Usamos inteligencia artificial en el proyecto:
 - Departamento de Matemáticas, UNAL. *Programa del curso Introducción a las Ciencias de la Computación y a la Programación*, 2026-2.
 - J. Gómez, A. Rodríguez, C. Cubides y C. Sierra. Diapositivas del curso: *Funciones en Python* (T05), *Cadenas en Python* (T10), *Listas en Python* (T12), *Tuplas en Python* (T13) y *Arreglos y Matrices* (T13).
 - A. Rodríguez. *Proyecto Final ICCP — Enunciado* y *Guía de GitHub*, 2026.
-- Anthropic. Claude (asistente de IA), usado a través de Claude Code, diciembre de 2026.
+- Anthropic. Claude, usado a través de Claude Code, diciembre de 2026.

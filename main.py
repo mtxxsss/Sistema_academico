@@ -1,7 +1,4 @@
-"""Sistema de Gestión Académica: todo lo que se ve en pantalla.
-
-Ejecutar desde la carpeta del proyecto con:  python3 main.py
-Los cálculos están en funciones.py y el guardado en almacenamiento.py.
+"""Sistema de Gestión Académica, todo lo que se ve en pantalla.
 """
 
 import almacenamiento
@@ -17,7 +14,6 @@ ANCHO = 66   # ancho de las líneas de los títulos
 # ---------------------------------------------------------------------------
 
 def mostrar_titulo(texto):
-    """Muestra un título entre dos líneas."""
     print()
     print("=" * ANCHO)
     print("  " + texto)

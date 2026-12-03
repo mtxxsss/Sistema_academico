@@ -150,6 +150,8 @@ La clave está escrita en `config.py`.
 | Daniel Ferrer | Cambió el programa en temas de estructura y puso los dos roles (profesor y estudiante), las 15 materias reales de la malla, el recomendador por enfoque y carga, el cifrado César, los datos de ejemplo y las pruebas automáticas. |
 | Matías Castiblanco | Pulió la parte de consola y simplificó el código, escribió este reporte y editó el video de la presentación.|
 
+OJO: Estas contribuciones no se pueden tan detallado en el historial de commits del proyecto ya que primero lo trabajamos por ZIP
+
 ## 5. Uso de IA
 
 Usamos inteligencia artificial en el proyecto:
